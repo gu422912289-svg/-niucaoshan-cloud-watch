@@ -1,0 +1,220 @@
+{
+  "schema": "cloudsea-offline-score-v1",
+  "scoring_version": "offline-port-v1.1.0 (V4.13.1 logic; parity not certified)",
+  "algorithm_source": "V4.13 base logic + V4.13.1 below-terrain filtering",
+  "parity_with_live_web": "NOT_YET_CERTIFIED; browser sunrise and raw API request timing can differ",
+  "sunrise_method": "NOAA approximate algorithm (not Open-Meteo daily.sunrise; archive did not record sunrise)",
+  "source_snapshot": "snapshots/niucaoshan/2026-12/20261214T114447+0800_niucaoshan_2026-12-14_to_2026-12-17.json",
+  "source_sha256": "30848f5fdea3c8f571426100791d11e93f681ae69e1670478e517a3580b67adf",
+  "source_capture_beijing": "2026-12-14T11:44:50+08:00",
+  "site": {
+    "label": "牛草山",
+    "lat": 31.044687,
+    "lon": 116.265979,
+    "altitude_m": 1350
+  },
+  "scored_at_utc": "2026-12-14T03:44:52+00:00",
+  "scores_are_probabilities": false,
+  "daily_results": [
+    {
+      "target_date": "2026-12-14",
+      "window": "04:00-08:00 Asia/Shanghai",
+      "sunrise_used": "2026-12-14T07:05",
+      "formation_index": 81,
+      "viewability_index": 59,
+      "risk_title": "有机会，但需复核云层位置",
+      "formation_factors": [
+        {
+          "name": "低层水汽（近地面替代）",
+          "weight": 15,
+          "value": 92.52000000000001
+        },
+        {
+          "name": "逆温稳定度",
+          "weight": 25,
+          "value": 65
+        },
+        {
+          "name": "逐层低云",
+          "weight": 25,
+          "value": 100
+        },
+        {
+          "name": "风速条件",
+          "weight": 15,
+          "value": 65
+        }
+      ],
+      "formation_available_weight": 80,
+      "near_viewpoint_cloud_pct": 59.85999999999999,
+      "below_viewpoint_cloud_pct": 65.8,
+      "visibility_grid_min_m": 540.0,
+      "rain": {
+        "cap": 65,
+        "modes_available": 2,
+        "maximums_mm": [
+          0.17,
+          0.5
+        ]
+      },
+      "cloud_discount_factor": 0.73,
+      "profile_models_available": 2,
+      "cloud_models_available": 2,
+      "composite_inputs": {
+        "rh": 96.4,
+        "low": 100.0,
+        "wind": 16.419999999999998
+      }
+    },
+    {
+      "target_date": "2026-12-15",
+      "window": "04:00-08:00 Asia/Shanghai",
+      "sunrise_used": "2026-12-15T07:05",
+      "formation_index": 84,
+      "viewability_index": 30,
+      "risk_title": "山顶洗头风险偏高",
+      "formation_factors": [
+        {
+          "name": "低层水汽（近地面替代）",
+          "weight": 15,
+          "value": 88.2
+        },
+        {
+          "name": "逆温稳定度",
+          "weight": 25,
+          "value": 65
+        },
+        {
+          "name": "逐层低云",
+          "weight": 25,
+          "value": 100
+        },
+        {
+          "name": "风速条件",
+          "weight": 15,
+          "value": 85
+        }
+      ],
+      "formation_available_weight": 80,
+      "near_viewpoint_cloud_pct": 72.18,
+      "below_viewpoint_cloud_pct": 82.6,
+      "visibility_grid_min_m": 1900.0,
+      "rain": {
+        "cap": 30,
+        "modes_available": 2,
+        "maximums_mm": [
+          0.5,
+          1.5
+        ]
+      },
+      "cloud_discount_factor": 0.5301,
+      "profile_models_available": 2,
+      "cloud_models_available": 2,
+      "composite_inputs": {
+        "rh": 94.0,
+        "low": 99.4,
+        "wind": 9.540000000000001
+      }
+    },
+    {
+      "target_date": "2026-12-16",
+      "window": "04:00-08:00 Asia/Shanghai",
+      "sunrise_used": "2026-12-16T07:06",
+      "formation_index": 83,
+      "viewability_index": 30,
+      "risk_title": "山顶洗头风险偏高",
+      "formation_factors": [
+        {
+          "name": "低层水汽（近地面替代）",
+          "weight": 15,
+          "value": 84.96000000000001
+        },
+        {
+          "name": "逆温稳定度",
+          "weight": 25,
+          "value": 65
+        },
+        {
+          "name": "逐层低云",
+          "weight": 25,
+          "value": 100
+        },
+        {
+          "name": "风速条件",
+          "weight": 15,
+          "value": 85
+        }
+      ],
+      "formation_available_weight": 80,
+      "near_viewpoint_cloud_pct": 91.43999999999998,
+      "below_viewpoint_cloud_pct": 84.0,
+      "visibility_grid_min_m": 2620.0,
+      "rain": {
+        "cap": 30,
+        "modes_available": 2,
+        "maximums_mm": [
+          0.9,
+          1.0
+        ]
+      },
+      "cloud_discount_factor": 0.4464,
+      "profile_models_available": 2,
+      "cloud_models_available": 2,
+      "composite_inputs": {
+        "rh": 92.2,
+        "low": 79.8,
+        "wind": 5.66
+      }
+    },
+    {
+      "target_date": "2026-12-17",
+      "window": "04:00-08:00 Asia/Shanghai",
+      "sunrise_used": "2026-12-17T07:06",
+      "formation_index": 85,
+      "viewability_index": 55,
+      "risk_title": "有机会，但需复核云层位置",
+      "formation_factors": [
+        {
+          "name": "低层水汽（近地面替代）",
+          "weight": 15,
+          "value": 91.8
+        },
+        {
+          "name": "逆温稳定度",
+          "weight": 25,
+          "value": 65
+        },
+        {
+          "name": "逐层低云",
+          "weight": 25,
+          "value": 100
+        },
+        {
+          "name": "风速条件",
+          "weight": 15,
+          "value": 85
+        }
+      ],
+      "formation_available_weight": 80,
+      "near_viewpoint_cloud_pct": 60.61999999999999,
+      "below_viewpoint_cloud_pct": 86.6,
+      "visibility_grid_min_m": 580.0,
+      "rain": {
+        "cap": null,
+        "modes_available": 2,
+        "maximums_mm": [
+          0.0,
+          0.0
+        ]
+      },
+      "cloud_discount_factor": 0.6424,
+      "profile_models_available": 2,
+      "cloud_models_available": 2,
+      "composite_inputs": {
+        "rh": 96.0,
+        "low": 26.8,
+        "wind": 0.52
+      }
+    }
+  ]
+}
